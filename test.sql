@@ -1,0 +1,3 @@
+use PRACTICE;
+
+SHOW TABLES;
